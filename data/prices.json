@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-11-29",
-  "priceDate": "2026-11-28",
+  "lastUpdated": "2026-11-30",
+  "priceDate": "2026-12-01",
   "today": {
     "essence95": 1.78,
     "essence98": 1.87,
     "diesel": 2.24,
-    "mazout_plus": 1.32,
-    "mazout": 1.36
+    "mazout_plus": 1.3,
+    "mazout": 1.35
   },
   "daily": [
     {
@@ -4928,27 +4928,17 @@
       "diesel": 2.24,
       "mazout_plus": 1.32,
       "mazout": 1.36
+    },
+    {
+      "date": "2026-12-01",
+      "essence95": 1.78,
+      "essence98": 1.87,
+      "diesel": 2.24,
+      "mazout_plus": 1.3,
+      "mazout": 1.35
     }
   ],
   "monthly": [
-    {
-      "year": 2024,
-      "month": 11,
-      "essence95": 1.66,
-      "essence98": 1.74,
-      "diesel": 1.76,
-      "mazout_plus": 0.83,
-      "mazout": 0.87
-    },
-    {
-      "year": 2024,
-      "month": 12,
-      "essence95": 1.67,
-      "essence98": 1.74,
-      "diesel": 1.76,
-      "mazout_plus": 0.84,
-      "mazout": 0.88
-    },
     {
       "year": 2025,
       "month": 1,
@@ -5146,6 +5136,24 @@
       "diesel": 2.45,
       "mazout_plus": 1.54,
       "mazout": 1.58
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "essence95": 1.85,
+      "essence98": 1.96,
+      "diesel": 2.34,
+      "mazout_plus": 1.39,
+      "mazout": 1.44
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "essence95": 1.78,
+      "essence98": 1.87,
+      "diesel": 2.24,
+      "mazout_plus": 1.3,
+      "mazout": 1.35
     }
   ],
   "annual": [
