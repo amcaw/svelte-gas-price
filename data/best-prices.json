@@ -185,19 +185,19 @@
     {
       "province": "Namur",
       "essence95": {
-        "locality": "Limbourg",
-        "price": 1.562,
-        "url": null
+        "locality": "Gembloux",
+        "price": 1.578,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Gembloux/5030/BE_nm_1222"
       },
       "super98": {
-        "locality": "Hainaut",
-        "price": 1.674,
-        "url": null
+        "locality": "Fosses-la-Ville",
+        "price": 1.769,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Fosses-la-Ville/5070/BE_nm_1241"
       },
       "diesel": {
-        "locality": "Limbourg",
-        "price": 1.985,
-        "url": null
+        "locality": "Couvin",
+        "price": 1.997,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Couvin/5660/BE_nm_1549"
       }
     }
   ]
