@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-03",
   "source": "carbu.com",
   "provinces": [
     {
@@ -190,9 +190,9 @@
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Gembloux/5030/BE_nm_1222"
       },
       "super98": {
-        "locality": "Fosses-la-Ville",
-        "price": 1.769,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Fosses-la-Ville/5070/BE_nm_1241"
+        "locality": "Couvin",
+        "price": 1.611,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Couvin/5660/BE_nm_1549"
       },
       "diesel": {
         "locality": "Gembloux",
