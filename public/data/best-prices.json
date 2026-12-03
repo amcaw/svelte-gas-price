@@ -34,7 +34,7 @@
       },
       "diesel": {
         "locality": "Kampenhout",
-        "price": 1.989,
+        "price": 1.987,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Kampenhout/1910/BE_bf_294"
       }
     },
@@ -52,7 +52,7 @@
       },
       "diesel": {
         "locality": "Nivelles",
-        "price": 1.988,
+        "price": 1.987,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Nivelles/1400/BE_bw_153"
       }
     },
@@ -105,9 +105,9 @@
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Denderleeuw/9470/BE_foi_2672"
       },
       "diesel": {
-        "locality": "Lokeren",
-        "price": 1.989,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Lokeren/9160/BE_foi_2596"
+        "locality": "Gavere",
+        "price": 1.977,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Gavere/9890/BE_foi_2826"
       }
     },
     {
@@ -190,9 +190,9 @@
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Gembloux/5030/BE_nm_1222"
       },
       "super98": {
-        "locality": "Couvin",
-        "price": 1.611,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Couvin/5660/BE_nm_1549"
+        "locality": "Philippeville",
+        "price": 1.619,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Philippeville/5600/BE_nm_1493"
       },
       "diesel": {
         "locality": "Gembloux",
