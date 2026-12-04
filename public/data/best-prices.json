@@ -10,14 +10,14 @@
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Rijkevorsel/2310/BE_a_362"
       },
       "super98": {
-        "locality": "Dessel",
-        "price": 1.744,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Dessel/2480/BE_a_393"
+        "locality": "Retie",
+        "price": 1.739,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Retie/2470/BE_a_392"
       },
       "diesel": {
-        "locality": "Schoten",
-        "price": 2.007,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Schoten/2900/BE_a_454"
+        "locality": "Beerse",
+        "price": 2.011,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Beerse/2340/BE_a_369"
       }
     },
     {
@@ -42,7 +42,7 @@
       "province": "Brabant Wallon",
       "essence95": {
         "locality": "Nivelles",
-        "price": 1.569,
+        "price": 1.566,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Nivelles/1400/BE_bw_153"
       },
       "super98": {
@@ -141,9 +141,9 @@
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Dison/4820/BE_lg_1143"
       },
       "diesel": {
-        "locality": "Liège",
+        "locality": "Sprimont",
         "price": 2.021,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Liege/4000/BE_lg_826"
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Sprimont/4140/BE_lg_860"
       }
     },
     {
@@ -186,7 +186,7 @@
       "province": "Namur",
       "essence95": {
         "locality": "Gembloux",
-        "price": 1.578,
+        "price": 1.576,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Gembloux/5030/BE_nm_1222"
       },
       "super98": {
