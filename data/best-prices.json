@@ -41,9 +41,9 @@
     {
       "province": "Brabant Wallon",
       "essence95": {
-        "locality": "Genappe",
+        "locality": "Braine-le-Ch&acirc;teau",
         "price": 1.589,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Genappe/1470/BE_bw_184"
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Braine-le-Chateau/1440/BE_bw_168"
       },
       "super98": {
         "locality": "Jodoigne",
@@ -185,19 +185,19 @@
     {
       "province": "Namur",
       "essence95": {
-        "locality": "Gembloux",
-        "price": 1.619,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Gembloux/5030/BE_nm_1222"
+        "locality": "Anvers",
+        "price": 1.582,
+        "url": null
       },
       "super98": {
-        "locality": "Philippeville",
+        "locality": "Namur",
         "price": 1.623,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Philippeville/5600/BE_nm_1493"
+        "url": null
       },
       "diesel": {
-        "locality": "Couvin",
-        "price": 2.019,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Couvin/5660/BE_nm_1549"
+        "locality": "Flandre Occidentale",
+        "price": 1.998,
+        "url": null
       }
     }
   ]
