@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-05",
   "source": "carbu.com",
   "provinces": [
     {
       "province": "Anvers",
       "essence95": {
-        "locality": "Rijkevorsel",
-        "price": 1.574,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Rijkevorsel/2310/BE_a_362"
+        "locality": "Turnhout",
+        "price": 1.582,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Turnhout/2300/BE_a_361"
       },
       "super98": {
         "locality": "Retie",
-        "price": 1.739,
+        "price": 1.743,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Retie/2470/BE_a_392"
       },
       "diesel": {
@@ -23,13 +23,13 @@
     {
       "province": "Brabant Flamand",
       "essence95": {
-        "locality": "Grimbergen",
-        "price": 1.582,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Grimbergen/1850/BE_bf_283"
+        "locality": "Diest",
+        "price": 1.587,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Diest/3290/BE_bf_529"
       },
       "super98": {
         "locality": "Kampenhout",
-        "price": 1.755,
+        "price": 1.759,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Kampenhout/1910/BE_bf_294"
       },
       "diesel": {
@@ -41,13 +41,13 @@
     {
       "province": "Brabant Wallon",
       "essence95": {
-        "locality": "Nivelles",
-        "price": 1.566,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Nivelles/1400/BE_bw_153"
+        "locality": "Genappe",
+        "price": 1.589,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Genappe/1470/BE_bw_184"
       },
       "super98": {
         "locality": "Jodoigne",
-        "price": 1.754,
+        "price": 1.758,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Jodoigne/1370/BE_bw_133"
       },
       "diesel": {
@@ -59,27 +59,27 @@
     {
       "province": "Bruxelles",
       "essence95": {
-        "locality": "Schaerbeek",
-        "price": 1.589,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Schaerbeek/1030/BE_bx_5"
+        "locality": "Evere",
+        "price": 1.594,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Evere/1140/BE_bx_47"
       },
       "super98": {
         "locality": "Evere",
-        "price": 1.812,
+        "price": 1.816,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Evere/1140/BE_bx_47"
       },
       "diesel": {
-        "locality": "Evere",
-        "price": 2.019,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Evere/1140/BE_bx_47"
+        "locality": "Schaerbeek",
+        "price": 2.021,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Schaerbeek/1030/BE_bx_5"
       }
     },
     {
       "province": "Flandre Occidentale",
       "essence95": {
-        "locality": "Brugge",
-        "price": 1.579,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Brugge/8000/BE_foc_2292"
+        "locality": "Kortrijk",
+        "price": 1.609,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Kortrijk/8500/BE_foc_2360"
       },
       "super98": {
         "locality": "Anzegem",
@@ -95,13 +95,13 @@
     {
       "province": "Flandre Orientale",
       "essence95": {
-        "locality": "Dendermonde",
-        "price": 1.566,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Dendermonde/9200/BE_foi_2607"
+        "locality": "Laarne",
+        "price": 1.599,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Laarne/9270/BE_foi_2626"
       },
       "super98": {
         "locality": "Denderleeuw",
-        "price": 1.684,
+        "price": 1.688,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Denderleeuw/9470/BE_foi_2672"
       },
       "diesel": {
@@ -113,14 +113,14 @@
     {
       "province": "Hainaut",
       "essence95": {
-        "locality": "Mons",
-        "price": 1.579,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Mons/7000/BE_ht_1945"
+        "locality": "Bernissart",
+        "price": 1.586,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Bernissart/7320/BE_ht_2056"
       },
       "super98": {
-        "locality": "Leuze-en-Hainaut",
-        "price": 1.674,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Leuze-en-Hainaut/7900/BE_ht_2245"
+        "locality": "Chimay",
+        "price": 1.679,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Chimay/6460/BE_ht_1651"
       },
       "diesel": {
         "locality": "Momignies",
@@ -131,13 +131,13 @@
     {
       "province": "Liège",
       "essence95": {
-        "locality": "Aywaille",
-        "price": 1.574,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Aywaille/4920/BE_lg_1177"
+        "locality": "Liège",
+        "price": 1.598,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Liege/4000/BE_lg_826"
       },
       "super98": {
         "locality": "Dison",
-        "price": 1.754,
+        "price": 1.758,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Dison/4820/BE_lg_1143"
       },
       "diesel": {
@@ -149,13 +149,13 @@
     {
       "province": "Limbourg",
       "essence95": {
-        "locality": "Maaseik",
-        "price": 1.562,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Maaseik/3680/BE_li_667"
+        "locality": "Hasselt",
+        "price": 1.596,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Hasselt/3500/BE_li_603"
       },
       "super98": {
         "locality": "Maaseik",
-        "price": 1.729,
+        "price": 1.733,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Maaseik/3680/BE_li_667"
       },
       "diesel": {
@@ -167,13 +167,13 @@
     {
       "province": "Luxembourg",
       "essence95": {
-        "locality": "Saint-Hubert",
-        "price": 1.617,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Saint-Hubert/6870/BE_lu_1860"
+        "locality": "Bertrix",
+        "price": 1.672,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Bertrix/6880/BE_lu_1863"
       },
       "super98": {
         "locality": "Paliseul",
-        "price": 1.794,
+        "price": 1.798,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Paliseul/6850/BE_lu_1845"
       },
       "diesel": {
@@ -186,12 +186,12 @@
       "province": "Namur",
       "essence95": {
         "locality": "Gembloux",
-        "price": 1.576,
+        "price": 1.619,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Gembloux/5030/BE_nm_1222"
       },
       "super98": {
         "locality": "Philippeville",
-        "price": 1.619,
+        "price": 1.623,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Philippeville/5600/BE_nm_1493"
       },
       "diesel": {
