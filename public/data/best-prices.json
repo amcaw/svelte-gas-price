@@ -1,23 +1,23 @@
 {
-  "lastUpdated": "2026-12-05",
+  "lastUpdated": "2026-12-06",
   "source": "carbu.com",
   "provinces": [
     {
       "province": "Anvers",
       "essence95": {
-        "locality": "Turnhout",
+        "locality": "Anvers",
         "price": 1.582,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Turnhout/2300/BE_a_361"
+        "url": null
       },
       "super98": {
-        "locality": "Retie",
-        "price": 1.743,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Retie/2470/BE_a_392"
+        "locality": "Namur",
+        "price": 1.623,
+        "url": null
       },
       "diesel": {
-        "locality": "Beerse",
-        "price": 2.011,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Beerse/2340/BE_a_369"
+        "locality": "Flandre Occidentale",
+        "price": 1.998,
+        "url": null
       }
     },
     {
@@ -141,9 +141,9 @@
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Dison/4820/BE_lg_1143"
       },
       "diesel": {
-        "locality": "Liège",
-        "price": 2.021,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Liege/4000/BE_lg_826"
+        "locality": "Beyne-Heusay",
+        "price": 2.043,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Beyne-Heusay/4610/BE_lg_1064"
       }
     },
     {
@@ -185,19 +185,19 @@
     {
       "province": "Namur",
       "essence95": {
-        "locality": "Anvers",
-        "price": 1.582,
-        "url": null
+        "locality": "Gembloux",
+        "price": 1.619,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Gembloux/5030/BE_nm_1222"
       },
       "super98": {
-        "locality": "Namur",
+        "locality": "Philippeville",
         "price": 1.623,
-        "url": null
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Philippeville/5600/BE_nm_1493"
       },
       "diesel": {
-        "locality": "Flandre Occidentale",
-        "price": 1.998,
-        "url": null
+        "locality": "Couvin",
+        "price": 2.019,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Couvin/5660/BE_nm_1549"
       }
     }
   ]
