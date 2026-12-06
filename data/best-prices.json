@@ -5,19 +5,19 @@
     {
       "province": "Anvers",
       "essence95": {
-        "locality": "Anvers",
+        "locality": "Turnhout",
         "price": 1.582,
-        "url": null
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Turnhout/2300/BE_a_361"
       },
       "super98": {
-        "locality": "Namur",
-        "price": 1.623,
-        "url": null
+        "locality": "Retie",
+        "price": 1.743,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Retie/2470/BE_a_392"
       },
       "diesel": {
-        "locality": "Flandre Occidentale",
-        "price": 1.998,
-        "url": null
+        "locality": "Beerse",
+        "price": 2.011,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Beerse/2340/BE_a_369"
       }
     },
     {
