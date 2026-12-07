@@ -23,9 +23,9 @@
     {
       "province": "Brabant Flamand",
       "essence95": {
-        "locality": "Diest",
-        "price": 1.587,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Diest/3290/BE_bf_529"
+        "locality": "Tielt-Winge",
+        "price": 1.602,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Tielt-Winge/3390/BE_bf_571"
       },
       "super98": {
         "locality": "Kampenhout",
@@ -113,9 +113,9 @@
     {
       "province": "Hainaut",
       "essence95": {
-        "locality": "Mons",
-        "price": 1.612,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Mons/7000/BE_ht_1945"
+        "locality": "Bernissart",
+        "price": 1.586,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Bernissart/7320/BE_ht_2056"
       },
       "super98": {
         "locality": "Chimay",
@@ -131,9 +131,9 @@
     {
       "province": "Liège",
       "essence95": {
-        "locality": "Sprimont",
-        "price": 1.598,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Sprimont/4140/BE_lg_860"
+        "locality": "Aywaille",
+        "price": 1.617,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Aywaille/4920/BE_lg_1177"
       },
       "super98": {
         "locality": "Dison",
@@ -149,9 +149,9 @@
     {
       "province": "Limbourg",
       "essence95": {
-        "locality": "Hasselt",
-        "price": 1.596,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Hasselt/3500/BE_li_603"
+        "locality": "Maaseik",
+        "price": 1.605,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Maaseik/3680/BE_li_667"
       },
       "super98": {
         "locality": "Maaseik",
