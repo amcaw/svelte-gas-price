@@ -41,9 +41,9 @@
     {
       "province": "Brabant Wallon",
       "essence95": {
-        "locality": "Braine-le-Ch&acirc;teau",
+        "locality": "Genappe",
         "price": 1.589,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Braine-le-Chateau/1440/BE_bw_168"
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Genappe/1470/BE_bw_184"
       },
       "super98": {
         "locality": "Jodoigne",
@@ -113,9 +113,9 @@
     {
       "province": "Hainaut",
       "essence95": {
-        "locality": "Bernissart",
-        "price": 1.586,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Bernissart/7320/BE_ht_2056"
+        "locality": "Mons",
+        "price": 1.612,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Mons/7000/BE_ht_1945"
       },
       "super98": {
         "locality": "Chimay",
@@ -131,9 +131,9 @@
     {
       "province": "Liège",
       "essence95": {
-        "locality": "Liège",
+        "locality": "Sprimont",
         "price": 1.598,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Liege/4000/BE_lg_826"
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Sprimont/4140/BE_lg_860"
       },
       "super98": {
         "locality": "Dison",
@@ -195,9 +195,9 @@
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Philippeville/5600/BE_nm_1493"
       },
       "diesel": {
-        "locality": "Couvin",
-        "price": 2.019,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Couvin/5660/BE_nm_1549"
+        "locality": "Jemeppe-sur-Sambre",
+        "price": 1.999,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Jemeppe-sur-Sambre/5190/BE_nm_1278"
       }
     }
   ]
