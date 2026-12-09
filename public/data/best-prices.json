@@ -10,14 +10,14 @@
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Beerse/2340/BE_a_369"
       },
       "super98": {
-        "locality": "Kontich",
+        "locality": "Edegem",
         "price": 1.678,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Kontich/2550/BE_a_406"
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Edegem/2650/BE_a_422"
       },
       "diesel": {
-        "locality": "Beerse",
-        "price": 1.927,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Beerse/2340/BE_a_369"
+        "locality": "Brasschaat",
+        "price": 1.926,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Brasschaat/2930/BE_a_457"
       }
     },
     {
@@ -29,7 +29,7 @@
       },
       "super98": {
         "locality": "Kampenhout",
-        "price": 1.759,
+        "price": 1.762,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Kampenhout/1910/BE_bf_294"
       },
       "diesel": {
@@ -96,7 +96,7 @@
       "province": "Flandre Orientale",
       "essence95": {
         "locality": "Dendermonde",
-        "price": 1.609,
+        "price": 1.605,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Dendermonde/9200/BE_foi_2607"
       },
       "super98": {
