@@ -5,9 +5,9 @@
     {
       "province": "Anvers",
       "essence95": {
-        "locality": "Anvers",
+        "locality": "Beerse",
         "price": 1.605,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Anvers/2000/BE_a_310"
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Beerse/2340/BE_a_369"
       },
       "super98": {
         "locality": "Kontich",
@@ -33,16 +33,16 @@
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Kampenhout/1910/BE_bf_294"
       },
       "diesel": {
-        "locality": "Zaventem",
+        "locality": "Kortenberg",
         "price": 1.919,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Zaventem/1930/BE_bf_297"
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Kortenberg/3070/BE_bf_489"
       }
     },
     {
       "province": "Brabant Wallon",
       "essence95": {
         "locality": "Nivelles",
-        "price": 1.605,
+        "price": 1.612,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Nivelles/1400/BE_bw_153"
       },
       "super98": {
