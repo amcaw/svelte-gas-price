@@ -6,7 +6,7 @@
       "province": "Anvers",
       "essence95": {
         "locality": "Rijkevorsel",
-        "price": 1.589,
+        "price": 1.591,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Rijkevorsel/2310/BE_a_362"
       },
       "super98": {
@@ -77,9 +77,9 @@
     {
       "province": "Flandre Occidentale",
       "essence95": {
-        "locality": "Brugge",
+        "locality": "Oostkamp",
         "price": 1.603,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Brugge/8000/BE_foc_2292"
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Oostkamp/8020/BE_foc_2295"
       },
       "super98": {
         "locality": "Anzegem",
@@ -119,7 +119,7 @@
       },
       "super98": {
         "locality": "Chimay",
-        "price": 1.735,
+        "price": 1.729,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Chimay/6460/BE_ht_1651"
       },
       "diesel": {
@@ -137,7 +137,7 @@
       },
       "super98": {
         "locality": "Dison",
-        "price": 1.751,
+        "price": 1.754,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Dison/4820/BE_lg_1143"
       },
       "diesel": {
@@ -167,9 +167,9 @@
     {
       "province": "Luxembourg",
       "essence95": {
-        "locality": "Bertrix",
-        "price": 1.643,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Bertrix/6880/BE_lu_1863"
+        "locality": "Marche-en-Famenne",
+        "price": 1.659,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Marche-en-Famenne/6900/BE_lu_1880"
       },
       "super98": {
         "locality": "Paliseul",
