@@ -41,9 +41,9 @@
     {
       "province": "Brabant Wallon",
       "essence95": {
-        "locality": "Nivelles",
+        "locality": "Braine-l'Alleud",
         "price": 1.586,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Nivelles/1400/BE_bw_153"
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Braine-l'Alleud/1420/BE_bw_2857"
       },
       "super98": {
         "locality": "Jodoigne",
@@ -83,7 +83,7 @@
       },
       "super98": {
         "locality": "Anzegem",
-        "price": 1.756,
+        "price": 1.759,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Anzegem/8570/BE_foc_2381"
       },
       "diesel": {
@@ -185,9 +185,9 @@
     {
       "province": "Namur",
       "essence95": {
-        "locality": "Assesse",
-        "price": 1.595,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Assesse/5330/BE_nm_1310"
+        "locality": "Hastière",
+        "price": 1.593,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Hastiere/5540/BE_nm_1398"
       },
       "super98": {
         "locality": "Fosses-la-Ville",
