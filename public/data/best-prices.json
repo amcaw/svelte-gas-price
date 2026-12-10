@@ -87,9 +87,9 @@
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Anzegem/8570/BE_foc_2381"
       },
       "diesel": {
-        "locality": "Deerlijk",
-        "price": 1.937,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Deerlijk/8540/BE_foc_2372"
+        "locality": "Hooglede",
+        "price": 1.929,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Hooglede/8830/BE_foc_2495"
       }
     },
     {
@@ -149,9 +149,9 @@
     {
       "province": "Limbourg",
       "essence95": {
-        "locality": "Bilzen",
-        "price": 1.591,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Bilzen/3740/BE_li_701"
+        "locality": "Hoeselt",
+        "price": 1.589,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Hoeselt/3730/BE_li_695"
       },
       "super98": {
         "locality": "Maaseik",
