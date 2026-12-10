@@ -1,12 +1,12 @@
 {
   "lastUpdated": "2026-12-10",
-  "priceDate": "2026-12-10",
+  "priceDate": "2026-12-11",
   "today": {
     "essence95": 1.8,
     "essence98": 1.87,
     "diesel": 2.14,
     "mazout_plus": 1.2,
-    "mazout": 1.25
+    "mazout": 1.24
   },
   "daily": [
     {
@@ -5008,6 +5008,14 @@
       "diesel": 2.14,
       "mazout_plus": 1.2,
       "mazout": 1.25
+    },
+    {
+      "date": "2026-12-11",
+      "essence95": 1.8,
+      "essence98": 1.87,
+      "diesel": 2.14,
+      "mazout_plus": 1.2,
+      "mazout": 1.24
     }
   ],
   "monthly": [
