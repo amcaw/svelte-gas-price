@@ -23,9 +23,9 @@
     {
       "province": "Brabant Flamand",
       "essence95": {
-        "locality": "Grimbergen",
+        "locality": "Boortmeerbeek",
         "price": 1.599,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Grimbergen/1850/BE_bf_283"
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Boortmeerbeek/3190/BE_bf_508"
       },
       "super98": {
         "locality": "Kampenhout",
@@ -77,9 +77,9 @@
     {
       "province": "Flandre Occidentale",
       "essence95": {
-        "locality": "Oostkamp",
-        "price": 1.603,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Oostkamp/8020/BE_foc_2295"
+        "locality": "Knokke-Heist",
+        "price": 1.623,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Knokke-Heist/8300/BE_foc_2305"
       },
       "super98": {
         "locality": "Anzegem",
@@ -119,7 +119,7 @@
       },
       "super98": {
         "locality": "Chimay",
-        "price": 1.729,
+        "price": 1.739,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Chimay/6460/BE_ht_1651"
       },
       "diesel": {
@@ -195,9 +195,9 @@
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Fosses-la-Ville/5070/BE_nm_1241"
       },
       "diesel": {
-        "locality": "Gembloux",
-        "price": 1.934,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Gembloux/5030/BE_nm_1222"
+        "locality": "Jemeppe-sur-Sambre",
+        "price": 1.913,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Jemeppe-sur-Sambre/5190/BE_nm_1278"
       }
     }
   ]
