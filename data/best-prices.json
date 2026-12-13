@@ -5,19 +5,19 @@
     {
       "province": "Anvers",
       "essence95": {
-        "locality": "Rijkevorsel",
-        "price": 1.591,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Rijkevorsel/2310/BE_a_362"
+        "locality": "Flandre Orientale",
+        "price": 1.579,
+        "url": null
       },
       "super98": {
-        "locality": "Edegem",
+        "locality": "Anvers",
         "price": 1.665,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Edegem/2650/BE_a_422"
+        "url": null
       },
       "diesel": {
-        "locality": "Brasschaat",
-        "price": 1.926,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Brasschaat/2930/BE_a_457"
+        "locality": "Flandre Orientale",
+        "price": 1.899,
+        "url": null
       }
     },
     {
