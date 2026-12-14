@@ -5,19 +5,19 @@
     {
       "province": "Anvers",
       "essence95": {
-        "locality": "Rijkevorsel",
-        "price": 1.591,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Rijkevorsel/2310/BE_a_362"
+        "locality": "Edegem",
+        "price": 1.549,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Edegem/2650/BE_a_422"
       },
       "super98": {
         "locality": "Edegem",
-        "price": 1.665,
+        "price": 1.615,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Edegem/2650/BE_a_422"
       },
       "diesel": {
-        "locality": "Brasschaat",
-        "price": 1.926,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Brasschaat/2930/BE_a_457"
+        "locality": "Edegem",
+        "price": 1.889,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Edegem/2650/BE_a_422"
       }
     },
     {
@@ -87,9 +87,9 @@
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Anzegem/8570/BE_foc_2381"
       },
       "diesel": {
-        "locality": "Hooglede",
-        "price": 1.929,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Hooglede/8830/BE_foc_2495"
+        "locality": "Deerlijk",
+        "price": 1.937,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Deerlijk/8540/BE_foc_2372"
       }
     },
     {
@@ -119,7 +119,7 @@
       },
       "super98": {
         "locality": "Chimay",
-        "price": 1.739,
+        "price": 1.719,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Chimay/6460/BE_ht_1651"
       },
       "diesel": {
@@ -191,7 +191,7 @@
       },
       "super98": {
         "locality": "Fosses-la-Ville",
-        "price": 1.756,
+        "price": 1.759,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Fosses-la-Ville/5070/BE_nm_1241"
       },
       "diesel": {
