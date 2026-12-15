@@ -23,9 +23,9 @@
     {
       "province": "Brabant Flamand",
       "essence95": {
-        "locality": "Bierbeek",
+        "locality": "Boortmeerbeek",
         "price": 1.599,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Bierbeek/3360/BE_bf_554"
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Boortmeerbeek/3190/BE_bf_508"
       },
       "super98": {
         "locality": "Kampenhout",
@@ -42,7 +42,7 @@
       "province": "Brabant Wallon",
       "essence95": {
         "locality": "Braine-l'Alleud",
-        "price": 1.586,
+        "price": 1.579,
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Braine-l'Alleud/1420/BE_bw_2857"
       },
       "super98": {
@@ -69,17 +69,17 @@
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Evere/1140/BE_bx_47"
       },
       "diesel": {
-        "locality": "Evere",
-        "price": 1.868,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Evere/1140/BE_bx_47"
+        "locality": "Anderlecht",
+        "price": 1.866,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Anderlecht/1070/BE_bx_20"
       }
     },
     {
       "province": "Flandre Occidentale",
       "essence95": {
-        "locality": "Waregem",
-        "price": 1.599,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Waregem/8790/BE_foc_2484"
+        "locality": "Knokke-Heist",
+        "price": 1.623,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Knokke-Heist/8300/BE_foc_2305"
       },
       "super98": {
         "locality": "Anzegem",
@@ -113,9 +113,9 @@
     {
       "province": "Hainaut",
       "essence95": {
-        "locality": "Charleroi",
+        "locality": "Fleurus",
         "price": 1.599,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Charleroi/6000/BE_ht_1578"
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Fleurus/6220/BE_ht_1617"
       },
       "super98": {
         "locality": "Chimay",
@@ -123,9 +123,9 @@
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Chimay/6460/BE_ht_1651"
       },
       "diesel": {
-        "locality": "Charleroi",
-        "price": 1.855,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Charleroi/6000/BE_ht_1578"
+        "locality": "Thuin",
+        "price": 1.849,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Thuin/6530/BE_ht_1678"
       }
     },
     {
@@ -159,9 +159,9 @@
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Maaseik/3680/BE_li_667"
       },
       "diesel": {
-        "locality": "Bilzen",
-        "price": 1.849,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Bilzen/3740/BE_li_701"
+        "locality": "Hoeselt",
+        "price": 1.848,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Hoeselt/3730/BE_li_695"
       }
     },
     {
