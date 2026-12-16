@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15",
+  "lastUpdated": "2026-12-16",
   "source": "carbu.com",
   "provinces": [
     {
@@ -167,9 +167,9 @@
     {
       "province": "Luxembourg",
       "essence95": {
-        "locality": "Bertrix",
-        "price": 1.649,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Bertrix/6880/BE_lu_1863"
+        "locality": "Saint-Hubert",
+        "price": 1.648,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 95 (E10)/Saint-Hubert/6870/BE_lu_1860"
       },
       "super98": {
         "locality": "Paliseul",
@@ -177,9 +177,9 @@
         "url": "https://carbu.com/belgique//index.php/liste-stations-service/Super 98 (E5)/Paliseul/6850/BE_lu_1845"
       },
       "diesel": {
-        "locality": "Marche-en-Famenne",
-        "price": 1.919,
-        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Marche-en-Famenne/6900/BE_lu_1880"
+        "locality": "Saint-Hubert",
+        "price": 1.899,
+        "url": "https://carbu.com/belgique//index.php/liste-stations-service/Diesel (B7)/Saint-Hubert/6870/BE_lu_1860"
       }
     },
     {
