@@ -5096,6 +5096,14 @@
       "diesel": 2.11,
       "mazout_plus": 1.2,
       "mazout": 1.24
+    },
+    {
+      "date": "2026-12-22",
+      "essence95": 1.77,
+      "essence98": 1.84,
+      "diesel": 2.11,
+      "mazout_plus": 1.2,
+      "mazout": 1.24
     }
   ],
   "monthly": [
