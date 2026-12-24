@@ -5120,6 +5120,38 @@
       "diesel": 2.09,
       "mazout_plus": 1.21,
       "mazout": 1.26
+    },
+    {
+      "date": "2026-12-25",
+      "essence95": 1.81,
+      "essence98": 1.89,
+      "diesel": 2.09,
+      "mazout_plus": 1.19,
+      "mazout": 1.23
+    },
+    {
+      "date": "2026-12-26",
+      "essence95": 1.81,
+      "essence98": 1.89,
+      "diesel": 2.09,
+      "mazout_plus": 1.19,
+      "mazout": 1.23
+    },
+    {
+      "date": "2026-12-27",
+      "essence95": 1.81,
+      "essence98": 1.89,
+      "diesel": 2.09,
+      "mazout_plus": 1.19,
+      "mazout": 1.23
+    },
+    {
+      "date": "2026-12-28",
+      "essence95": 1.81,
+      "essence98": 1.89,
+      "diesel": 2.09,
+      "mazout_plus": 1.19,
+      "mazout": 1.23
     }
   ],
   "monthly": [
