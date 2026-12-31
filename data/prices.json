@@ -5176,27 +5176,41 @@
       "diesel": 2.09,
       "mazout_plus": 1.14,
       "mazout": 1.18
+    },
+    {
+      "date": "2027-01-01",
+      "essence95": 1.8,
+      "essence98": 1.88,
+      "diesel": 2.03,
+      "mazout_plus": 1.12,
+      "mazout": 1.16
+    },
+    {
+      "date": "2027-01-02",
+      "essence95": 1.8,
+      "essence98": 1.88,
+      "diesel": 2.03,
+      "mazout_plus": 1.12,
+      "mazout": 1.16
+    },
+    {
+      "date": "2027-01-03",
+      "essence95": 1.8,
+      "essence98": 1.88,
+      "diesel": 2.03,
+      "mazout_plus": 1.12,
+      "mazout": 1.16
+    },
+    {
+      "date": "2027-01-04",
+      "essence95": 1.8,
+      "essence98": 1.88,
+      "diesel": 2.03,
+      "mazout_plus": 1.12,
+      "mazout": 1.16
     }
   ],
   "monthly": [
-    {
-      "year": 2024,
-      "month": 12,
-      "essence95": 1.67,
-      "essence98": 1.74,
-      "diesel": 1.76,
-      "mazout_plus": 0.84,
-      "mazout": 0.88
-    },
-    {
-      "year": 2025,
-      "month": 1,
-      "essence95": 1.69,
-      "essence98": 1.76,
-      "diesel": 1.81,
-      "mazout_plus": 0.89,
-      "mazout": 0.93
-    },
     {
       "year": 2025,
       "month": 2,
@@ -5394,17 +5408,27 @@
       "diesel": 2.34,
       "mazout_plus": 1.39,
       "mazout": 1.44
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "essence95": 1.8,
+      "essence98": 1.87,
+      "diesel": 2.13,
+      "mazout_plus": 1.2,
+      "mazout": 1.25
+    },
+    {
+      "year": 2027,
+      "month": 1,
+      "essence95": 1.8,
+      "essence98": 1.88,
+      "diesel": 2.03,
+      "mazout_plus": 1.12,
+      "mazout": 1.16
     }
   ],
   "annual": [
-    {
-      "year": 2019,
-      "essence95": 1.47,
-      "essence98": 1.53,
-      "diesel": 1.52,
-      "mazout_plus": 0.67,
-      "mazout": 0.7
-    },
     {
       "year": 2020,
       "essence95": 1.35,
@@ -5460,6 +5484,14 @@
       "diesel": 2.13,
       "mazout_plus": 1.21,
       "mazout": 1.25
+    },
+    {
+      "year": 2027,
+      "essence95": 1.8,
+      "essence98": 1.88,
+      "diesel": 2.03,
+      "mazout_plus": 1.12,
+      "mazout": 1.16
     }
   ]
 }
